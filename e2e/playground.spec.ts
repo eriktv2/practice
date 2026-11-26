@@ -1,4 +1,5 @@
 // @ts-check
+//small change, just to check validity of new github keys
 import { test, expect } from '@playwright/test';
 import { YourStorePage } from '../pages/your_store_page.ts';
 import { SpecialOffersPage } from '../pages/special_offers_page.ts';
